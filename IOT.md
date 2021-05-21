@@ -1,4 +1,4 @@
-IOT-architecture
+****IOT-architecture
 
 IoT sisteminin yapı taşlarını ve bunların verileri toplamak, depolamak ve işlemek için nasıl bağlandıklarını gösteren IoT mimari şeması.
 
